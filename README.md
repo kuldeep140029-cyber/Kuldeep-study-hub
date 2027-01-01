@@ -1,4 +1,4 @@
-# Kuldeep Study Hub
+# Kuldeep Study Hub 
 
 A free study website for students. It works on phones and laptops, with no login.
 
